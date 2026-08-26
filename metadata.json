@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Studio Mobile",
+  "description": "A high-fidelity mobile-first interface for Google Gemini, featuring advanced model selection and high-thinking capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
